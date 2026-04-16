@@ -1,0 +1,314 @@
+[
+  {
+    "name": "LH-101",
+    "building": "Main Block",
+    "floor": 1,
+    "capacity": 120,
+    "type": "lecture_hall",
+    "equipment": ["Projector", "Sound System"],
+    "availability": {
+      "monday": [{"start": "09:00", "end": "17:00"}],
+      "tuesday": [{"start": "09:00", "end": "17:00"}],
+      "wednesday": [{"start": "09:00", "end": "17:00"}],
+      "thursday": [{"start": "09:00", "end": "17:00"}],
+      "friday": [{"start": "09:00", "end": "17:00"}],
+      "saturday": [],
+      "sunday": []
+    }
+  },
+  {
+    "name": "LH-102",
+    "building": "Main Block",
+    "floor": 1,
+    "capacity": 150,
+    "type": "lecture_hall",
+    "equipment": ["Projector"],
+    "availability": {
+      "monday": [{"start": "08:00", "end": "12:00"}],
+      "tuesday": [{"start": "12:00", "end": "16:00"}],
+      "wednesday": [{"start": "09:00", "end": "11:00"}],
+      "thursday": [{"start": "13:00", "end": "17:00"}],
+      "friday": [{"start": "10:00", "end": "14:00"}],
+      "saturday": [],
+      "sunday": []
+    }
+  },
+  {
+    "name": "LAB-CS1",
+    "building": "CS Block",
+    "floor": 2,
+    "capacity": 40,
+    "type": "lab",
+    "equipment": ["PCs", "Whiteboard"],
+    "availability": {
+      "monday": [{"start": "09:00", "end": "13:00"}],
+      "tuesday": [{"start": "13:00", "end": "17:00"}],
+      "wednesday": [{"start": "09:00", "end": "12:00"}],
+      "thursday": [{"start": "14:00", "end": "17:00"}],
+      "friday": [{"start": "10:00", "end": "13:00"}],
+      "saturday": [],
+      "sunday": []
+    }
+  },
+  {
+    "name": "LAB-CS2",
+    "building": "CS Block",
+    "floor": 2,
+    "capacity": 35,
+    "type": "lab",
+    "equipment": ["PCs", "Network Switches"],
+    "availability": {
+      "monday": [{"start": "10:00", "end": "15:00"}],
+      "tuesday": [{"start": "09:00", "end": "12:00"}],
+      "wednesday": [{"start": "12:00", "end": "16:00"}],
+      "thursday": [{"start": "10:00", "end": "14:00"}],
+      "friday": [{"start": "13:00", "end": "17:00"}],
+      "saturday": [],
+      "sunday": []
+    }
+  },
+  {
+    "name": "SR-201",
+    "building": "Seminar Block",
+    "floor": 2,
+    "capacity": 50,
+    "type": "seminar_room",
+    "equipment": ["Projector", "Air Conditioning"],
+    "availability": {
+      "monday": [{"start": "09:00", "end": "11:00"}],
+      "tuesday": [{"start": "11:00", "end": "13:00"}],
+      "wednesday": [{"start": "14:00", "end": "16:00"}],
+      "thursday": [{"start": "10:00", "end": "12:00"}],
+      "friday": [{"start": "12:00", "end": "14:00"}],
+      "saturday": [],
+      "sunday": []
+    }
+  },
+
+  {
+    "name": "SR-202",
+    "building": "Seminar Block",
+    "floor": 2,
+    "capacity": 45,
+    "type": "seminar_room",
+    "equipment": ["Microphone"],
+    "availability": {
+      "monday": [{"start": "10:00", "end": "12:00"}],
+      "tuesday": [{"start": "13:00", "end": "15:00"}],
+      "wednesday": [{"start": "11:00", "end": "13:00"}],
+      "thursday": [{"start": "09:00", "end": "11:00"}],
+      "friday": [{"start": "14:00", "end": "16:00"}],
+      "saturday": [],
+      "sunday": []
+    }
+  },
+  {
+    "name": "AUD-1",
+    "building": "Auditorium Block",
+    "floor": 0,
+    "capacity": 400,
+    "type": "auditorium",
+    "equipment": ["Stage", "Lighting", "Sound System"],
+    "availability": {
+      "monday": [{"start": "09:00", "end": "17:00"}],
+      "tuesday": [{"start": "09:00", "end": "17:00"}],
+      "wednesday": [{"start": "09:00", "end": "17:00"}],
+      "thursday": [{"start": "09:00", "end": "17:00"}],
+      "friday": [{"start": "09:00", "end": "17:00"}],
+      "saturday": [],
+      "sunday": []
+    }
+  },
+  {
+    "name": "AUD-2",
+    "building": "Auditorium Block",
+    "floor": 0,
+    "capacity": 350,
+    "type": "auditorium",
+    "equipment": ["Stage", "Sound System"],
+    "availability": {
+      "monday": [{"start": "10:00", "end": "14:00"}],
+      "tuesday": [{"start": "12:00", "end": "16:00"}],
+      "wednesday": [{"start": "10:00", "end": "13:00"}],
+      "thursday": [{"start": "14:00", "end": "17:00"}],
+      "friday": [{"start": "09:00", "end": "12:00"}],
+      "saturday": [],
+      "sunday": []
+    }
+  },
+
+  {
+    "name": "LH-201",
+    "building": "North Block",
+    "floor": 2,
+    "capacity": 100,
+    "type": "lecture_hall",
+    "equipment": ["Projector", "Whiteboard"],
+    "availability": {
+      "monday":[{"start":"09:00","end":"12:00"}],
+      "tuesday":[{"start":"12:00","end":"15:00"}],
+      "wednesday":[{"start":"10:00","end":"13:00"}],
+      "thursday":[{"start":"13:00","end":"16:00"}],
+      "friday":[{"start":"09:00","end":"11:00"}],
+      "saturday":[],
+      "sunday":[]
+    }
+  },
+  {
+    "name": "LH-202",
+    "building": "North Block",
+    "floor": 2,
+    "capacity": 110,
+    "type": "lecture_hall",
+    "equipment": ["Projector"],
+    "availability": {
+      "monday":[{"start":"10:00","end":"14:00"}],
+      "tuesday":[{"start":"09:00","end":"12:00"}],
+      "wednesday":[{"start":"12:00","end":"16:00"}],
+      "thursday":[{"start":"10:00","end":"14:00"}],
+      "friday":[{"start":"13:00","end":"17:00"}],
+      "saturday":[],
+      "sunday":[]
+    }
+  },
+
+  {
+    "name": "LAB-EE1",
+    "building": "Engineering Block",
+    "floor": 1,
+    "capacity": 30,
+    "type": "lab",
+    "equipment": ["Oscilloscopes", "Sensors"],
+    "availability": {
+      "monday":[{"start":"09:00","end":"13:00"}],
+      "tuesday":[{"start":"13:00","end":"16:00"}],
+      "wednesday":[{"start":"10:00","end":"12:00"}],
+      "thursday":[{"start":"11:00","end":"14:00"}],
+      "friday":[{"start":"09:00","end":"11:00"}],
+      "saturday":[],
+      "sunday":[]
+    }
+  },
+  {
+    "name": "LAB-EE2",
+    "building": "Engineering Block",
+    "floor": 1,
+    "capacity": 28,
+    "type": "lab",
+    "equipment": ["Oscilloscopes"],
+    "availability": {
+      "monday":[{"start":"10:00","end":"13:00"}],
+      "tuesday":[{"start":"09:00","end":"12:00"}],
+      "wednesday":[{"start":"12:00","end":"15:00"}],
+      "thursday":[{"start":"13:00","end":"17:00"}],
+      "friday":[{"start":"10:00","end":"13:00"}],
+      "saturday":[],
+      "sunday":[]
+    }
+  },
+
+  {
+    "name": "SR-301",
+    "building": "South Block",
+    "floor": 3,
+    "capacity": 60,
+    "type": "seminar_room",
+    "equipment": ["Projector"],
+    "availability": {
+      "monday":[{"start":"09:00","end":"10:00"}],
+      "tuesday":[{"start":"10:00","end":"11:00"}],
+      "wednesday":[{"start":"11:00","end":"12:00"}],
+      "thursday":[{"start":"12:00","end":"13:00"}],
+      "friday":[{"start":"13:00","end":"14:00"}],
+      "saturday":[],
+      "sunday":[]
+    }
+  },
+  {
+    "name": "SR-302",
+    "building": "South Block",
+    "floor": 3,
+    "capacity": 55,
+    "type": "seminar_room",
+    "equipment": ["Microphone"],
+    "availability": {
+      "monday":[{"start":"10:00","end":"12:00"}],
+      "tuesday":[{"start":"13:00","end":"15:00"}],
+      "wednesday":[{"start":"11:00","end":"13:00"}],
+      "thursday":[{"start":"09:00","end":"11:00"}],
+      "friday":[{"start":"14:00","end":"16:00"}],
+      "saturday":[],
+      "sunday":[]
+    }
+  },
+
+  {
+    "name": "LH-301",
+    "building": "East Block",
+    "floor": 3,
+    "capacity": 130,
+    "type": "lecture_hall",
+    "equipment": ["Projector", "Sound System"],
+    "availability": {
+      "monday":[{"start":"09:00","end":"17:00"}],
+      "tuesday":[{"start":"09:00","end":"17:00"}],
+      "wednesday":[{"start":"09:00","end":"17:00"}],
+      "thursday":[{"start":"09:00","end":"17:00"}],
+      "friday":[{"start":"09:00","end":"17:00"}],
+      "saturday":[],
+      "sunday":[]
+    }
+  },
+  {
+    "name": "LH-302",
+    "building": "East Block",
+    "floor": 3,
+    "capacity": 140,
+    "type": "lecture_hall",
+    "equipment": ["Projector"],
+    "availability": {
+      "monday":[{"start":"08:00","end":"12:00"}],
+      "tuesday":[{"start":"12:00","end":"16:00"}],
+      "wednesday":[{"start":"09:00","end":"11:00"}],
+      "thursday":[{"start":"13:00","end":"17:00"}],
+      "friday":[{"start":"10:00","end":"14:00"}],
+      "saturday":[],
+      "sunday":[]
+    }
+  },
+
+  {
+    "name": "LAB-CS3",
+    "building": "CS Block",
+    "floor": 2,
+    "capacity": 42,
+    "type": "lab",
+    "equipment": ["PCs"],
+    "availability": {
+      "monday":[{"start":"09:00","end":"13:00"}],
+      "tuesday":[{"start":"13:00","end":"17:00"}],
+      "wednesday":[{"start":"09:00","end":"12:00"}],
+      "thursday":[{"start":"14:00","end":"17:00"}],
+      "friday":[{"start":"10:00","end":"13:00"}],
+      "saturday":[],
+      "sunday":[]
+    }
+  },
+  {
+    "name": "LAB-CS4",
+    "building": "CS Block",
+    "floor": 2,
+    "capacity": 38,
+    "type": "lab",
+    "equipment": ["PCs", "Servers"],
+    "availability": {
+      "monday":[{"start":"10:00","end":"15:00"}],
+      "tuesday":[{"start":"09:00","end":"12:00"}],
+      "wednesday":[{"start":"12:00","end":"16:00"}],
+      "thursday":[{"start":"10:00","end":"14:00"}],
+      "friday":[{"start":"13:00","end":"17:00"}],
+      "saturday":[],
+      "sunday":[]
+    }
+  }
+]

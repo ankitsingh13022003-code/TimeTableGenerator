@@ -1,0 +1,909 @@
+[
+  {
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta@university.com",
+    "department": "Computer Science",
+    "specialization": ["Algorithms", "Data Structures"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["09:00-11:00"], "avoidTimeSlots": ["16:00-18:00"] }
+  },
+  {
+    "name": "Priya Nair",
+    "email": "priya.nair@university.com",
+    "department": "Computer Science",
+    "specialization": ["Machine Learning", "Deep Learning"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": ["10:00-12:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Rohan Kulkarni",
+    "email": "rohan.kulkarni@university.com",
+    "department": "Computer Science",
+    "specialization": ["Operating Systems", "Distributed Systems"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": ["14:00-16:00"], "avoidTimeSlots": ["09:00-10:00"] }
+  },
+  {
+    "name": "Neha Verma",
+    "email": "neha.verma@university.com",
+    "department": "Computer Science",
+    "specialization": ["Computer Networks", "Cyber Security"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 15,
+    "preferences": { "preferredTimeSlots": ["11:00-13:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Karthik Srinivasan",
+    "email": "karthik.srinivasan@university.com",
+    "department": "Computer Science",
+    "specialization": ["Databases", "Big Data"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": ["14:00-16:00"] }
+  },
+  {
+    "name": "Aisha Rahman",
+    "email": "aisha.rahman@university.com",
+    "department": "Computer Science",
+    "specialization": ["AI", "NLP"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["09:00-11:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Vikram Sethi",
+    "email": "vikram.sethi@university.com",
+    "department": "Computer Science",
+    "specialization": ["Web Development", "Full Stack"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 18,
+    "preferences": { "preferredTimeSlots": ["10:00-12:00"], "avoidTimeSlots": ["16:00-18:00"] }
+  },
+  {
+    "name": "Sarah Ahmed",
+    "email": "sarah.ahmed@university.com",
+    "department": "Computer Science",
+    "specialization": ["Cloud Computing", "DevOps"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Kabir Ansari",
+    "email": "kabir.ansari@university.com",
+    "department": "Computer Science",
+    "specialization": ["ML", "Computer Vision"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 15,
+    "preferences": { "preferredTimeSlots": ["13:00-15:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Ritika Shinde",
+    "email": "ritika.shinde@university.com",
+    "department": "Computer Science",
+    "specialization": ["Cyber Security", "Ethical Hacking"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": ["11:00-13:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Daniel Kim",
+    "email": "daniel.kim@university.com",
+    "department": "Computer Science",
+    "specialization": ["Deep Learning", "Reinforcement Learning"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Wei Zhang",
+    "email": "wei.zhang@university.com",
+    "department": "Computer Science",
+    "specialization": ["Operating Systems", "Networks"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": ["09:00-11:00"] }
+  },
+  {
+    "name": "Hassan Qureshi",
+    "email": "hassan.qureshi@university.com",
+    "department": "Computer Science",
+    "specialization": ["AI", "ML"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Maya Kapoor",
+    "email": "maya.kapoor@university.com",
+    "department": "Computer Science",
+    "specialization": ["DBMS", "Big Data"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 15,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Uday Patil",
+    "email": "uday.patil@university.com",
+    "department": "Computer Science",
+    "specialization": ["Algorithms", "Theory"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["09:00-11:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Fatima Shaikh",
+    "email": "fatima.shaikh@university.com",
+    "department": "Computer Science",
+    "specialization": ["NLP", "Deep Learning"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Omar Siddiqui",
+    "email": "omar.siddiqui@university.com",
+    "department": "Computer Science",
+    "specialization": ["Cybersecurity", "Networks"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": ["10:00-12:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Aditya Rao",
+    "email": "aditya.rao@university.com",
+    "department": "Computer Science",
+    "specialization": ["Full Stack", "Cloud"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 20,
+    "preferences": { "preferredTimeSlots": ["14:00-16:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Meera Krishnan",
+    "email": "meera.krishnan@university.com",
+    "department": "Computer Science",
+    "specialization": ["ML", "Data Science"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["11:00-13:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Samir Banerjee",
+    "email": "samir.banerjee@university.com",
+    "department": "Computer Science",
+    "specialization": ["Operating Systems", "Systems Design"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Aman Tiwari",
+    "email": "aman.tiwari@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Power Systems", "High Voltage"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Nikita Sahu",
+    "email": "nikita.sahu@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Electronics", "Embedded Systems"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Imran Malik",
+    "email": "imran.malik@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Control Systems", "Signals"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 15,
+    "preferences": { "preferredTimeSlots": ["09:00-11:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Rajdeep Singh",
+    "email": "rajdeep.singh@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Machines", "Power Electronics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 18,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Harsha Reddy",
+    "email": "harsha.reddy@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Signal Processing", "DSP"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Lakshmi Rao",
+    "email": "lakshmi.rao@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Circuits", "Analog"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": ["11:00-13:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Anwar Hussain",
+    "email": "anwar.hussain@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Embedded", "IoT"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": ["10:00-12:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Jin Park",
+    "email": "jin.park@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["VLSI", "Semiconductors"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Mohammed Yusuf",
+    "email": "mohammed.yusuf@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Power Distribution", "Machines"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Sanya Mathur",
+    "email": "sanya.mathur@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Electromagnetics", "RF"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Ravi Kumar",
+    "email": "ravi.kumar@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Power Electronics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 15,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Tanvi Shah",
+    "email": "tanvi.shah@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Control Systems"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Ahmed Khan",
+    "email": "ahmed.khan@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Signals", "DSP"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["09:00-11:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Li Wei",
+    "email": "li.wei@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Circuits"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Shivani Joshi",
+    "email": "shivani.joshi@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Analog", "Power"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 18,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Yash Patel",
+    "email": "yash.patel@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Electronics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": ["09:00-11:00"] }
+  },
+  {
+    "name": "Nora Rahim",
+    "email": "nora.rahim@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Power Systems"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["13:00-15:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Suresh Iyer",
+    "email": "suresh.iyer@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Embedded"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Zara Sheikh",
+    "email": "zara.sheikh@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Control", "Signals"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 15,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Prakash Venkatesh",
+    "email": "prakash.venkatesh@university.com",
+    "department": "Electrical Engineering",
+    "specialization": ["Machines"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  [
+  {
+    "name": "Vishal Shetty",
+    "email": "vishal.shetty@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Thermodynamics", "Heat Transfer"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Rina Das",
+    "email": "rina.das@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Fluid Mechanics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Harish Prasad",
+    "email": "harish.prasad@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Manufacturing", "CNC"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 15,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Kunal Arora",
+    "email": "kunal.arora@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Dynamics", "Machines"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 18,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Mohit Sharma",
+    "email": "mohit.sharma@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Mechanics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Sadia Khan",
+    "email": "sadia.khan@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Robotics", "Automation"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["11:00-13:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Dev Anand",
+    "email": "dev.anand@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Heat Transfer", "Thermo"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Anita Joseph",
+    "email": "anita.joseph@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Manufacturing"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Rahul Jadhav",
+    "email": "rahul.jadhav@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Kinematics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Suresh Babu",
+    "email": "suresh.babu@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Thermal Engineering"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["10:00-12:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Anwar Shaikh",
+    "email": "anwar.shaikh@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Fluid Mechanics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Wei Liu",
+    "email": "wei.liu@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Automation"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Amrita Ghosh",
+    "email": "amrita.ghosh@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Robotics", "Dynamics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Karan Oberoi",
+    "email": "karan.oberoi@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Thermo"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 18,
+    "preferences": { "preferredTimeSlots": ["09:00-11:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Sanjay Patil",
+    "email": "sanjay.patil@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Manufacturing"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Amina Farooq",
+    "email": "amina.farooq@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Automation", "Robotics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 15,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "John Miller",
+    "email": "john.miller@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Heat Transfer"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Sakshi Kelkar",
+    "email": "sakshi.kelkar@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Fluid Dynamics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["14:00-16:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Imtiaz Khan",
+    "email": "imtiaz.khan@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Manufacturing", "Materials"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Nikhil Ram",
+    "email": "nikhil.ram@university.com",
+    "department": "Mechanical Engineering",
+    "specialization": ["Dynamics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 18,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  }
+],
+[
+  {
+    "name": "Ravi Shankar",
+    "email": "ravi.shankar@university.com",
+    "department": "Agriculture",
+    "specialization": ["Soil Science", "Horticulture"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Anjali Mishra",
+    "email": "anjali.mishra@university.com",
+    "department": "Agriculture",
+    "specialization": ["Crop Science"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Mohammed Irfan",
+    "email": "mohammed.irfan@university.com",
+    "department": "Agriculture",
+    "specialization": ["Plant Pathology"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 15,
+    "preferences": { "preferredTimeSlots": ["11:00-13:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Sukhdeep Kaur",
+    "email": "sukhdeep.kaur@university.com",
+    "department": "Agriculture",
+    "specialization": ["Agro Economics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Rohit Yadav",
+    "email": "rohit.yadav@university.com",
+    "department": "Agriculture",
+    "specialization": ["Organic Farming"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Amina Siddiqui",
+    "email": "amina.siddiqui@university.com",
+    "department": "Agriculture",
+    "specialization": ["Crop Production"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Sanya Zaveri",
+    "email": "sanya.zaveri@university.com",
+    "department": "Agriculture",
+    "specialization": ["Horticulture"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["10:00-12:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Gurpreet Singh",
+    "email": "gurpreet.singh@university.com",
+    "department": "Agriculture",
+    "specialization": ["Soil Chemistry"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Li Chang",
+    "email": "li.chang@university.com",
+    "department": "Agriculture",
+    "specialization": ["Agro-Meteorology"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Fatima Noor",
+    "email": "fatima.noor@university.com",
+    "department": "Agriculture",
+    "specialization": ["Plant Pathology"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["13:00-15:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Manoj Kumar",
+    "email": "manoj.kumar@university.com",
+    "department": "Agriculture",
+    "specialization": ["Soil Fertility"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Zoya Ahmed",
+    "email": "zoya.ahmed@university.com",
+    "department": "Agriculture",
+    "specialization": ["Horticulture"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": ["11:00-13:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Robert Lewis",
+    "email": "robert.lewis@university.com",
+    "department": "Agriculture",
+    "specialization": ["Crop Management"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Abdul Rahman",
+    "email": "abdul.rahman@university.com",
+    "department": "Agriculture",
+    "specialization": ["Organic Farming"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Shruti Mehra",
+    "email": "shruti.mehra@university.com",
+    "department": "Agriculture",
+    "specialization": ["Crop Science"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 18,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Omar Al-Sayed",
+    "email": "omar.sayed@university.com",
+    "department": "Agriculture",
+    "specialization": ["Agro Economics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Priya Sharma",
+    "email": "priya.sharma@university.com",
+    "department": "Agriculture",
+    "specialization": ["Soil Science"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Aarav Jain",
+    "email": "aarav.jain@university.com",
+    "department": "Agriculture",
+    "specialization": ["Plant Pathology"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Jasleen Kaur",
+    "email": "jasleen.kaur@university.com",
+    "department": "Agriculture",
+    "specialization": ["Horticulture"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": ["09:00-11:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Carlos Mendes",
+    "email": "carlos.mendes@university.com",
+    "department": "Agriculture",
+    "specialization": ["Crop Production"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 15,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  }
+],
+[
+  {
+    "name": "Aditya Krishnan",
+    "email": "aditya.krishnan@university.com",
+    "department": "Mathematics",
+    "specialization": ["Calculus", "Linear Algebra"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Nida Khan",
+    "email": "nida.khan@university.com",
+    "department": "Mathematics",
+    "specialization": ["Probability", "Statistics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Raghav Sharma",
+    "email": "raghav.sharma@university.com",
+    "department": "Mathematics",
+    "specialization": ["Differential Equations"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 18,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Mehwish Ali",
+    "email": "mehwish.ali@university.com",
+    "department": "Mathematics",
+    "specialization": ["Abstract Algebra"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["09:00-11:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Yun Ho",
+    "email": "yun.ho@university.com",
+    "department": "Mathematics",
+    "specialization": ["Complex Analysis"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Farhan Siddiqui",
+    "email": "farhan.siddiqui@university.com",
+    "department": "Mathematics",
+    "specialization": ["Linear Algebra"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Vandana Kulkarni",
+    "email": "vandana.kulkarni@university.com",
+    "department": "Mathematics",
+    "specialization": ["Game Theory"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Jai Patel",
+    "email": "jai.patel@university.com",
+    "department": "Mathematics",
+    "specialization": ["Topology"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 15,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Sarah Lee",
+    "email": "sarah.lee@university.com",
+    "department": "Mathematics",
+    "specialization": ["Probability"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Mohan Iyer",
+    "email": "mohan.iyer@university.com",
+    "department": "Mathematics",
+    "specialization": ["Statistics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Reema Joshi",
+    "email": "reema.joshi@university.com",
+    "department": "Mathematics",
+    "specialization": ["Numerical Methods"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["10:00-12:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Bilal Ahmed",
+    "email": "bilal.ahmed@university.com",
+    "department": "Mathematics",
+    "specialization": ["Linear Algebra", "Sets"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Tom Wilson",
+    "email": "tom.wilson@university.com",
+    "department": "Mathematics",
+    "specialization": ["Calculus"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Harpreet Kaur",
+    "email": "harpreet.kaur@university.com",
+    "department": "Mathematics",
+    "specialization": ["Differential Equations"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Neeraj Gupta",
+    "email": "neeraj.gupta@university.com",
+    "department": "Mathematics",
+    "specialization": ["Linear Algebra"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Aisha Kamal",
+    "email": "aisha.kamal@university.com",
+    "department": "Mathematics",
+    "specialization": ["Abstract Algebra"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 14,
+    "preferences": { "preferredTimeSlots": ["14:00-16:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Dilip Desai",
+    "email": "dilip.desai@university.com",
+    "department": "Mathematics",
+    "specialization": ["Statistics"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 10,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Mary Thomas",
+    "email": "mary.thomas@university.com",
+    "department": "Mathematics",
+    "specialization": ["Topology"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 16,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Siddharth Kumar",
+    "email": "siddharth.kumar@university.com",
+    "department": "Mathematics",
+    "specialization": ["Game Theory"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 12,
+    "preferences": { "preferredTimeSlots": ["09:00-11:00"], "avoidTimeSlots": [] }
+  },
+  {
+    "name": "Omar Hassan",
+    "email": "omar.hassan@university.com",
+    "department": "Mathematics",
+    "specialization": ["Complex Analysis"],
+    "availability": "defaultAvailability()",
+    "maxHoursPerWeek": 18,
+    "preferences": { "preferredTimeSlots": [], "avoidTimeSlots": [] }
+  }
+]
+
+]
